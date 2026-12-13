@@ -1,0 +1,9 @@
+[user]
+	email = github@dankster.net
+	name = dankster
+[credential]
+	helper = manager
+[core]
+	editor = nvim
+[push]
+	autoSetupRemote = true
