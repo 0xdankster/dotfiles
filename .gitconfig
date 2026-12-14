@@ -5,6 +5,6 @@
 	helper = manager
 [core]
 	editor = nvim
-	autocrlf = input
+	autocrlf = false
 [push]
 	autoSetupRemote = true
