@@ -1,11 +1,8 @@
 vim.opt.termguicolors = true
 vim.cmd.colorscheme("catppuccin")
 
-vim.g.mapleader = " "
-
 vim.opt.number = true
 vim.opt.relativenumber = true
-vim.opt.mouse = "a"
 vim.opt.scrolloff = 12
 vim.opt.sidescrolloff = 12
 
@@ -25,5 +22,8 @@ vim.opt.showmode = false
 vim.opt.fillchars = { eob = " " } -- hide '~' after end of buffer 
 
 vim.opt.mouse = "a"
+vim.opt.guifont = "JetBrainsMono Nerd Font Mono:h14"
 
-vim.opt.guifont = "JetBrainsMono Nerd Font Mono:h12"
+if (vim.fn.has('win32')) then
+    vim.opt.shell = '"C:\\Program Files\\Git\\usr\\bin\\bash.exe"'
+end
