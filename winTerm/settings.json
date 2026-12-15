@@ -41,6 +41,26 @@
     "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
     "keybindings":
     [
+        // Unbind font change binds
+        { "keys": "ctrl+plus", "id": null },
+        { "keys": "ctrl+minus", "id": null },
+        { "keys": "ctrl+numpad_plus", "id": null },
+        { "keys": "ctrl+numpad_minus", "id": null },
+
+        // Unbind tab movement
+        { "keys": "ctrl+tab", "id": null },
+        { "keys": "ctrl+shift+tab", "id": null },
+
+        // Unbind window management
+        { "keys": "alt+shift+down", "id": null },
+        { "keys": "alt+shift+left", "id": null },
+        { "keys": "alt+shift+right", "id": null },
+        { "keys": "alt+shift+up", "id": null },
+        { "keys": "alt+down", "id": null },
+        { "keys": "alt+left", "id": null },
+        { "keys": "alt+right", "id": null },
+        { "keys": "alt+up", "id": null },
+
         // Tab management
         { "keys": "ctrl+shift+t", "id": "Terminal.OpenNewTab" },
         { "keys": "ctrl+shift+q", "id": "Terminal.CloseTab" },
@@ -62,30 +82,7 @@
         { "keys": "alt+shift+j", "id": "Terminal.ResizePaneDown" },
         { "keys": "alt+shift+k", "id": "Terminal.ResizePaneUp" },
         { "keys": "alt+shift+l", "id": "Terminal.ResizePaneRight" },
-        { "keys": "ctrl+shift+z", "id": "Terminal.TogglePaneZoom" },
-
-        // Scrollback
-        { "keys": "ctrl+shift+l", "id": "Terminal.ClearBuffer" },
-
-        // Unbind font change binds
-        { "keys": "ctrl+plus", "id": null },
-        { "keys": "ctrl+minus", "id": null },
-        { "keys": "ctrl+numpad_plus", "id": null },
-        { "keys": "ctrl+numpad_minus", "id": null },
-
-        // Unbind tab movement
-        { "keys": "ctrl+tab", "id": null },
-        { "keys": "ctrl+shift+tab", "id": null },
-
-        // Unbind window management
-        { "keys": "alt+shift+down", "id": "Terminal.ResizePaneDown" },
-        { "keys": "alt+shift+left", "id": "Terminal.ResizePaneLeft" },
-        { "keys": "alt+shift+right", "id": "Terminal.ResizePaneRight" },
-        { "keys": "alt+shift+up", "id": "Terminal.ResizePaneUp" },
-        { "keys": "alt+down", "id": "Terminal.MoveFocusDown" },
-        { "keys": "alt+left", "id": "Terminal.MoveFocusLeft" },
-        { "keys": "alt+right", "id": "Terminal.MoveFocusRight" },
-        { "keys": "alt+up", "id": "Terminal.MoveFocusUp" },
+        { "keys": "ctrl+shift+z", "id": "Terminal.TogglePaneZoom" }
     ],
     "newTabMenu":
     [
@@ -108,11 +105,6 @@
         "list":
         [
             {
-                "colorScheme": "Campbell",
-                "font":
-                {
-                    "face": "Cascadia Mono"
-                },
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
                 "hidden": false,
                 "name": "Windows PowerShell"
